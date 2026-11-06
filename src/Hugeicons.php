@@ -308,6 +308,7 @@ enum Hugeicons: string
     case ArchiveArrowUp = 'hugeicons-archive-arrow-up';
     case ArchiveOff03 = 'hugeicons-archive-off-03';
     case ArchiveOff04 = 'hugeicons-archive-off-04';
+    case ArchiveOff = 'hugeicons-archive-off';
     case ArchiveRestore = 'hugeicons-archive-restore';
     case ArchiveX = 'hugeicons-archive-x';
     case Archive = 'hugeicons-archive';
@@ -440,6 +441,7 @@ enum Hugeicons: string
     case Attachment01 = 'hugeicons-attachment-01';
     case Attachment02 = 'hugeicons-attachment-02';
     case AttachmentCircle = 'hugeicons-attachment-circle';
+    case AttachmentOff = 'hugeicons-attachment-off';
     case AttachmentSquare = 'hugeicons-attachment-square';
     case Attachment = 'hugeicons-attachment';
     case Auction = 'hugeicons-auction';
@@ -1049,6 +1051,7 @@ enum Hugeicons: string
     case CarSignal = 'hugeicons-car-signal';
     case CarTaxiFront = 'hugeicons-car-taxi-front';
     case CarTime = 'hugeicons-car-time';
+    case CarTransmission = 'hugeicons-car-transmission';
     case Caravan = 'hugeicons-caravan';
     case CardExchange01 = 'hugeicons-card-exchange-01';
     case CardExchange02 = 'hugeicons-card-exchange-02';
@@ -1127,6 +1130,7 @@ enum Hugeicons: string
     case ChartCandlestick = 'hugeicons-chart-candlestick';
     case ChartColumnBig = 'hugeicons-chart-column-big';
     case ChartColumnDecreasing = 'hugeicons-chart-column-decreasing';
+    case ChartColumnDots = 'hugeicons-chart-column-dots';
     case ChartColumnIncreasing = 'hugeicons-chart-column-increasing';
     case ChartColumnStacked = 'hugeicons-chart-column-stacked';
     case ChartColumn = 'hugeicons-chart-column';
@@ -1629,6 +1633,7 @@ enum Hugeicons: string
     case CreditCardChange = 'hugeicons-credit-card-change';
     case CreditCardDefrost = 'hugeicons-credit-card-defrost';
     case CreditCardFreeze = 'hugeicons-credit-card-freeze';
+    case CreditCardLink = 'hugeicons-credit-card-link';
     case CreditCardNotAccept = 'hugeicons-credit-card-not-accept';
     case CreditCardNotFound = 'hugeicons-credit-card-not-found';
     case CreditCardPos = 'hugeicons-credit-card-pos';
@@ -1981,6 +1986,8 @@ enum Hugeicons: string
     case Edit02 = 'hugeicons-edit-02';
     case Edit03 = 'hugeicons-edit-03';
     case Edit04 = 'hugeicons-edit-04';
+    case EditMultiple01 = 'hugeicons-edit-multiple-01';
+    case EditMultiple = 'hugeicons-edit-multiple';
     case EditOff03 = 'hugeicons-edit-off-03';
     case EditOff04 = 'hugeicons-edit-off-04';
     case EditOff = 'hugeicons-edit-off';
@@ -2316,6 +2323,8 @@ enum Hugeicons: string
     case FolderLocked = 'hugeicons-folder-locked';
     case FolderManagement = 'hugeicons-folder-management';
     case FolderMinus = 'hugeicons-folder-minus';
+    case FolderMoveIn = 'hugeicons-folder-move-in';
+    case FolderMoveTo = 'hugeicons-folder-move-to';
     case FolderMusic = 'hugeicons-folder-music';
     case FolderOff = 'hugeicons-folder-off';
     case FolderOpenDot = 'hugeicons-folder-open-dot';
@@ -2326,6 +2335,7 @@ enum Hugeicons: string
     case FolderPlus = 'hugeicons-folder-plus';
     case FolderRemove = 'hugeicons-folder-remove';
     case FolderRoot = 'hugeicons-folder-root';
+    case FolderSearch01 = 'hugeicons-folder-search-01';
     case FolderSearch2 = 'hugeicons-folder-search-2';
     case FolderSearchTwo = 'hugeicons-folder-search-two';
     case FolderSearch = 'hugeicons-folder-search';
@@ -2546,6 +2556,7 @@ enum Hugeicons: string
     case Ham = 'hugeicons-ham';
     case Hamburger01 = 'hugeicons-hamburger-01';
     case Hamburger02 = 'hugeicons-hamburger-02';
+    case Hammer01 = 'hugeicons-hammer-01';
     case Hammer = 'hugeicons-hammer';
     case HandBag01 = 'hugeicons-hand-bag-01';
     case HandBag02 = 'hugeicons-hand-bag-02';
@@ -3092,6 +3103,7 @@ enum Hugeicons: string
     case ListIndentIncrease = 'hugeicons-list-indent-increase';
     case ListMinus = 'hugeicons-list-minus';
     case ListMusic = 'hugeicons-list-music';
+    case ListOrderedAz = 'hugeicons-list-ordered-az';
     case ListOrdered = 'hugeicons-list-ordered';
     case ListPlus = 'hugeicons-list-plus';
     case ListRestart = 'hugeicons-list-restart';
@@ -3455,6 +3467,7 @@ enum Hugeicons: string
     case Microchip = 'hugeicons-microchip';
     case Microscope = 'hugeicons-microscope';
     case MicrosoftAdmin = 'hugeicons-microsoft-admin';
+    case MicrosoftTeams = 'hugeicons-microsoft-teams';
     case Microsoft = 'hugeicons-microsoft';
     case Microwave = 'hugeicons-microwave';
     case Milestone = 'hugeicons-milestone';
@@ -3510,6 +3523,7 @@ enum Hugeicons: string
     case MoneyAdd02 = 'hugeicons-money-add-02';
     case MoneyBag01 = 'hugeicons-money-bag-01';
     case MoneyBag02 = 'hugeicons-money-bag-02';
+    case MoneyBagTime = 'hugeicons-money-bag-time';
     case MoneyExchange01 = 'hugeicons-money-exchange-01';
     case MoneyExchange02 = 'hugeicons-money-exchange-02';
     case MoneyExchange03 = 'hugeicons-money-exchange-03';
@@ -5183,6 +5197,21 @@ enum Hugeicons: string
     case Sunglasses = 'hugeicons-sunglasses';
     case Sunrise = 'hugeicons-sunrise';
     case Sunset = 'hugeicons-sunset';
+    case SuperIntelligence01 = 'hugeicons-super-intelligence-01';
+    case SuperIntelligence02 = 'hugeicons-super-intelligence-02';
+    case SuperIntelligence03 = 'hugeicons-super-intelligence-03';
+    case SuperIntelligenceChat = 'hugeicons-super-intelligence-chat';
+    case SuperIntelligenceCloud = 'hugeicons-super-intelligence-cloud';
+    case SuperIntelligenceFile = 'hugeicons-super-intelligence-file';
+    case SuperIntelligenceFolder = 'hugeicons-super-intelligence-folder';
+    case SuperIntelligenceRobot = 'hugeicons-super-intelligence-robot';
+    case SuperIntelligenceSearch = 'hugeicons-super-intelligence-search';
+    case SuperIntelligenceSetting = 'hugeicons-super-intelligence-setting';
+    case SuperIntelligenceShield = 'hugeicons-super-intelligence-shield';
+    case SuperIntelligenceSpeech = 'hugeicons-super-intelligence-speech';
+    case SuperIntelligenceVideo = 'hugeicons-super-intelligence-video';
+    case SuperIntelligenceVoice = 'hugeicons-super-intelligence-voice';
+    case SuperIntelligence = 'hugeicons-super-intelligence';
     case SuperMarioToad = 'hugeicons-super-mario-toad';
     case SuperMario = 'hugeicons-super-mario';
     case Superscript = 'hugeicons-superscript';
@@ -5477,6 +5506,8 @@ enum Hugeicons: string
     case Timer02 = 'hugeicons-timer-02';
     case TimerOff = 'hugeicons-timer-off';
     case TimerReset = 'hugeicons-timer-reset';
+    case TinderSquare = 'hugeicons-tinder-square';
+    case Tinder = 'hugeicons-tinder';
     case Tips = 'hugeicons-tips';
     case Tire = 'hugeicons-tire';
     case Tired01 = 'hugeicons-tired-01';
@@ -5660,6 +5691,8 @@ enum Hugeicons: string
     case UngroupLayers = 'hugeicons-ungroup-layers';
     case Ungroup = 'hugeicons-ungroup';
     case Unhappy = 'hugeicons-unhappy';
+    case UnionCircle = 'hugeicons-union-circle';
+    case UnionHorizontalCircle = 'hugeicons-union-horizontal-circle';
     case UniversalAccessCircle = 'hugeicons-universal-access-circle';
     case UniversalAccess = 'hugeicons-universal-access';
     case University = 'hugeicons-university';
