@@ -6,7 +6,7 @@
     "build": "bun ./bin/compile-icons.mjs"
   },
   "devDependencies": {
-    "@hugeicons/core-free-icons": "^4.4.0",
+    "@hugeicons/core-free-icons": "^4.5.2",
     "svgo": "^4.1.0"
   }
 }

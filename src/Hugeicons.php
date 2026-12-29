@@ -1045,9 +1045,14 @@ enum Hugeicons: string
     case Car04 = 'hugeicons-car-04';
     case Car05 = 'hugeicons-car-05';
     case CarAlert = 'hugeicons-car-alert';
+    case CarCardSearch = 'hugeicons-car-card-search';
     case CarFront = 'hugeicons-car-front';
+    case CarLocation = 'hugeicons-car-location';
     case CarParking01 = 'hugeicons-car-parking-01';
     case CarParking02 = 'hugeicons-car-parking-02';
+    case CarSearch01 = 'hugeicons-car-search-01';
+    case CarSearch02 = 'hugeicons-car-search-02';
+    case CarSearch = 'hugeicons-car-search';
     case CarSignal = 'hugeicons-car-signal';
     case CarTaxiFront = 'hugeicons-car-taxi-front';
     case CarTime = 'hugeicons-car-time';
@@ -2809,6 +2814,7 @@ enum Hugeicons: string
     case InfinityCircle = 'hugeicons-infinity-circle';
     case InfinitySquare = 'hugeicons-infinity-square';
     case Info = 'hugeicons-info';
+    case Infographic = 'hugeicons-infographic';
     case InformationCircle = 'hugeicons-information-circle';
     case InformationDiamond = 'hugeicons-information-diamond';
     case InformationSquare = 'hugeicons-information-square';
@@ -3064,6 +3070,7 @@ enum Hugeicons: string
     case LicensePin = 'hugeicons-license-pin';
     case LicenseThirdParty = 'hugeicons-license-third-party';
     case License = 'hugeicons-license';
+    case Lifebuoy01 = 'hugeicons-lifebuoy-01';
     case Lifebuoy = 'hugeicons-lifebuoy';
     case LiftTruck = 'hugeicons-lift-truck';
     case Ligature = 'hugeicons-ligature';
@@ -3075,6 +3082,8 @@ enum Hugeicons: string
     case LineDotRightHorizontal = 'hugeicons-line-dot-right-horizontal';
     case LineSquiggle = 'hugeicons-line-squiggle';
     case LineStyle = 'hugeicons-line-style';
+    case LineWrapDisable = 'hugeicons-line-wrap-disable';
+    case LineWrap = 'hugeicons-line-wrap';
     case Line = 'hugeicons-line';
     case Liner = 'hugeicons-liner';
     case Link01 = 'hugeicons-link-01';
@@ -3127,6 +3136,7 @@ enum Hugeicons: string
     case Loading02 = 'hugeicons-loading-02';
     case Loading03 = 'hugeicons-loading-03';
     case Loading04 = 'hugeicons-loading-04';
+    case LoadsTruckSearch = 'hugeicons-loads-truck-search';
     case LocateFixed = 'hugeicons-locate-fixed';
     case LocateOff = 'hugeicons-locate-off';
     case Locate = 'hugeicons-locate';
@@ -4581,6 +4591,7 @@ enum Hugeicons: string
     case SearchAdd = 'hugeicons-search-add';
     case SearchAlert = 'hugeicons-search-alert';
     case SearchArea = 'hugeicons-search-area';
+    case SearchCarLocation = 'hugeicons-search-car-location';
     case SearchCheck = 'hugeicons-search-check';
     case SearchCircle = 'hugeicons-search-circle';
     case SearchCode = 'hugeicons-search-code';
@@ -4588,11 +4599,13 @@ enum Hugeicons: string
     case SearchFocus = 'hugeicons-search-focus';
     case SearchList01 = 'hugeicons-search-list-01';
     case SearchList02 = 'hugeicons-search-list-02';
+    case SearchLoads = 'hugeicons-search-loads';
     case SearchMinus = 'hugeicons-search-minus';
     case SearchRemove = 'hugeicons-search-remove';
     case SearchReplace = 'hugeicons-search-replace';
     case SearchSlash = 'hugeicons-search-slash';
     case SearchSquare = 'hugeicons-search-square';
+    case SearchTruck = 'hugeicons-search-truck';
     case SearchVisual = 'hugeicons-search-visual';
     case SearchX = 'hugeicons-search-x';
     case Searching = 'hugeicons-searching';
@@ -5627,6 +5640,7 @@ enum Hugeicons: string
     case TruckElectric = 'hugeicons-truck-electric';
     case TruckMonster = 'hugeicons-truck-monster';
     case TruckReturn = 'hugeicons-truck-return';
+    case TruckSearch = 'hugeicons-truck-search';
     case Truck = 'hugeicons-truck';
     case Trulli = 'hugeicons-trulli';
     case Tsunami = 'hugeicons-tsunami';
